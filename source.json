@@ -1,0 +1,26 @@
+{
+  "name": "European Union · Protein",
+  "hosts": [
+    "api.tech.ec.europa.eu"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "eu_protein",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "EU_PROTEIN_BEEF_PRICES.csv",
+          "EU_PROTEIN_BEEF_PRODUCTION.csv",
+          "EU_PROTEIN_CHICKEN_PRICES.csv",
+          "EU_PROTEIN_CHICKEN_PRODUCTION.csv",
+          "EU_PROTEIN_EGG_PRICES.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
